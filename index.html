@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a Computer Science Engineering student and aspiring developer.">
+  <title>My Portfolio | Computer Science Student</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">MyPortfolio<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="intro">HELLO, I'M</p>
+        <h1>Sarthak <span>Kukde</span></h1>
+        <h2>Computer Science Engineering Student</h2>
+        <p class="hero-description">
+          I enjoy building web applications, exploring new technologies,
+          and solving real-world problems through code.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">Explore My Work</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="profile-circle">SK</div>
+        <h3>Developer in Progress</h3>
+        <p>Learn. Build. Improve.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="section-label">GET TO KNOW ME</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-content">
+        <p>
+          I am a third-year B.Tech Computer Science and Engineering student
+          with an interest in software development, web technologies,
+          artificial intelligence, and problem-solving.
+        </p>
+        <p>
+          I enjoy turning ideas into practical projects, participating in
+          hackathons, and continuously improving my technical skills.
+          My goal is to become a skilled software developer.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="section-label">WHAT I WORK WITH</p>
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">C / C++</div>
+        <div class="skill-card">React</div>
+        <div class="skill-card">MySQL</div>
+        <div class="skill-card">Git & GitHub</div>
+        <div class="skill-card">Power BI</div>
+        <div class="skill-card">Machine Learning</div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="section-label">SOME THINGS I'VE BUILT</p>
+      <h2 class="section-title">My Projects</h2>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <h3>FASAL – Agriculture AI Platform</h3>
+          <p>
+            An agriculture decision-support platform that provides
+            crop recommendations using soil, weather, and market information.
+          </p>
+          <p class="tech-stack">React · Python · AI · MySQL</p>
+          <a href="#" class="project-link">Add project link →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>SecureVision</h3>
+          <p>
+            A cybersecurity threat intelligence dashboard designed
+            to monitor and present security-related information.
+          </p>
+          <p class="tech-stack">React · Python · MySQL</p>
+          <a href="#" class="project-link">Add project link →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <h3>Internship Application Tracker</h3>
+          <p>
+            A web application concept for managing internship applications,
+            deadlines, interview rounds, and progress.
+          </p>
+          <p class="tech-stack">React · Supabase · PostgreSQL</p>
+          <a href="#" class="project-link">Add project link →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <p class="section-label">MY JOURNEY</p>
+      <h2 class="section-title">Achievements</h2>
+
+      <div class="achievement-card">
+        <h3>Hackathon Participation</h3>
+        <p>Participated in hackathon activities and developed technology-based solutions.</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>Technical Learning</h3>
+        <p>Continuously learning cloud computing, AI, web development, and cybersecurity.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="section-label">LET'S CONNECT</p>
+      <h2 class="section-title">Contact Me</h2>
+      <p>Have an opportunity or an interesting project? Let's connect.</p>
+
+      <div class="contact-links">
+        <a href="mailto:sarthakkukde20@gmail.com">Email Me</a>
+        <a href="https://github.com/sarthakkukde20-max" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/Sarthak kukde/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Sarthak Kukde. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+</body>
+</html>
